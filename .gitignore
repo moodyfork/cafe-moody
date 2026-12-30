@@ -3,3 +3,6 @@ source/
 tools/
 *.log
 .DS_Store
+shots_local/
+shots_final/
+shots_final_local/
