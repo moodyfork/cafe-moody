@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 카페무디 (Cafe Moody) — 대구 달서구 이곡동·성서 브런치카페
+Sitemap: https://moodyfork.github.io/cafe-moody/sitemap.xml

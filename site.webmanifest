@@ -1,0 +1,15 @@
+{
+  "name": "카페무디 (Cafe Moody)",
+  "short_name": "카페무디",
+  "description": "대구 달서구 이곡동·성서 브런치카페 카페무디 공식 소개",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#0f1110",
+  "theme_color": "#0f1110",
+  "icons": [
+    {"src": "images/favicon-64.png", "sizes": "64x64", "type": "image/png"},
+    {"src": "images/apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}
+  ]
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://moodyfork.github.io/cafe-moody/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://moodyfork.github.io/cafe-moody/images/og-image.jpg</image:loc>
+      <image:title>카페무디 Cafe Moody — 대구 달서구 이곡동 성서 브런치카페</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://moodyfork.github.io/cafe-moody/images/cafe-moody-hero-1400.jpg</image:loc>
+      <image:title>성서 카페무디 외관 — CAFE moody 원형 간판</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://moodyfork.github.io/cafe-moody/images/cafe-moody-pasta-1400.jpg</image:loc>
+      <image:title>카페무디 브런치 파스타</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://moodyfork.github.io/cafe-moody/images/cafe-moody-window-stay-moody-800.jpg</image:loc>
+      <image:title>카페무디 stay moody 유리창과 화분</image:title>
+    </image:image>
+  </url>
+</urlset>

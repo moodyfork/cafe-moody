@@ -1,0 +1,5 @@
+# build sources & scratch (not part of the published site)
+source/
+tools/
+*.log
+.DS_Store
