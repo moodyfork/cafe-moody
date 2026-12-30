@@ -926,7 +926,7 @@ section[id] { scroll-margin-top: var(--header-h); }
   background: var(--surface);
 }
 .loc-photo picture { display: block; width: 100%; height: 100%; }
-.loc-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%; }
+.loc-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
 .loc-photo::after {
   content: "";
   position: absolute;
@@ -1114,7 +1114,7 @@ section[id] { scroll-margin-top: var(--header-h); }
     align-items: flex-start;
     margin-top: -6px;
   }
-  .hero-caption { bottom: 20px; right: var(--pad); }
+  .hero-caption { display: none; }
   .h1-ko { font-size: clamp(54px, 10.4vw, 86px); }
   .h1-en { font-size: clamp(28px, 4.6vw, 40px); }
 
