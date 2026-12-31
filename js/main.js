@@ -109,6 +109,47 @@
     });
   }
 
+  /* ---------- menu category tabs ---------- */
+  var menuTabs = document.getElementById('menuTabs');
+  if (menuTabs) {
+    var tabs = Array.prototype.slice.call(menuTabs.querySelectorAll('[role="tab"]'));
+    var tabPanels = tabs.map(function (tab) {
+      return document.getElementById(tab.getAttribute('aria-controls'));
+    });
+
+    var selectTab = function (idx, focusTab) {
+      tabs.forEach(function (tab, i) {
+        var on = i === idx;
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+        tab.tabIndex = on ? 0 : -1;
+        if (tabPanels[i]) tabPanels[i].hidden = !on;
+      });
+      if (focusTab) {
+        tabs[idx].focus();
+        if (tabs[idx].scrollIntoView) {
+          tabs[idx].scrollIntoView({ block: 'nearest', inline: 'center' });
+        }
+      }
+    };
+
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { selectTab(i, false); });
+      tab.addEventListener('keydown', function (e) {
+        var next = -1;
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = (i + 1) % tabs.length;
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = (i - 1 + tabs.length) % tabs.length;
+        else if (e.key === 'Home') next = 0;
+        else if (e.key === 'End') next = tabs.length - 1;
+        if (next >= 0) {
+          e.preventDefault();
+          selectTab(next, true);
+        }
+      });
+    });
+
+    selectTab(0, false);
+  }
+
   /* ---------- FAQ: open one at a time (optional, keeps page tidy) ---------- */
   var faqItems = document.querySelectorAll('.faq-item');
   faqItems.forEach(function (item) {
